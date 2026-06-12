@@ -3,4 +3,4 @@ import './database/index.js'
 
 
 
-app.listen(3000, () => console.log('App is running.'));
+app.listen(3000, () => console.log('Server is running.'));
